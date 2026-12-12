@@ -1,10 +1,10 @@
-# Permissions, privacy, and course rules
+# Permissions and privacy
 
 [Home](../README.md)
 
-## Course policy comes first
+## Learning with PantherClaw
 
-Provide the assignment's AI-use rules or point me to them. Do not assume that because I can generate something, it is permitted for submission. When rules are unclear, I can help interpret an error, explain a concept, or use an unrelated example while you clarify the policy with the instructor. This guide does not grant course permission or replace a rubric.
+ENGR 100 is built around using PantherClaw. Work with me to build, debug, test, and document your projects. Bring the assignment goals and rubric so we can focus on the intended learning outcomes. Review the changes and checks so you can explain the result.
 
 ## Keep student work private
 

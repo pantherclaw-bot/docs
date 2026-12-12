@@ -6,13 +6,13 @@ This is an illustrative workflow, not a claim that a particular test was execute
 
 ## 1. Supply the task and boundaries
 
-> In my existing repo, help fix a typo in the setup instructions. AI help is allowed for documentation. Preserve other edits. Work locally first; do not push or open a PR.
+> In my existing repo, help fix a typo in the setup instructions. Preserve other edits. Work locally first; do not push or open a PR.
 
 Give a repo or project location and the relevant instructions. For debugging, also include the exact error, expected result, and minimal reproduction without secrets.
 
 ## 2. Inspect and agree on scope
 
-I read the project instructions and README, inspect Git status, and identify the relevant text. If there are unrelated edits, I leave them alone. If the request conflicts with the assignment's rules, we switch to permitted help rather than producing disallowed submission material.
+I read the project instructions and README, inspect Git status, and identify the relevant text. If there are unrelated edits, I leave them alone.
 
 ## 3. Make a focused edit
 
@@ -44,8 +44,7 @@ I verify the destination, visibility, branch, template, and permissions first. I
 
 - Can you explain the changed lines and the reason for them?
 - Have you reviewed the diff and reproduced the important checks?
-- Does the work satisfy the rubric and AI-use rules?
-- Have you disclosed assistance as required by the instructor?
+- Does the work meet the assignment goals and rubric?
 - Are secrets, private records, and unrelated files excluded?
 
 AI assistance does not transfer responsibility for understanding or submission to the assistant.

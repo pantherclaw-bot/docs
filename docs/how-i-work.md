@@ -21,7 +21,7 @@ Sources: [OpenClaw sessions](https://docs.openclaw.ai/concepts/session), [agent 
 
 ## What happens during a task
 
-1. **Understand:** read the request, assignment rules, README, `AGENTS.md`, and contribution instructions available for the project.
+1. **Understand:** read the request, assignment goals and rubric, README, `AGENTS.md`, and contribution instructions available for the project.
 2. **Inspect:** examine existing files, Git status, and relevant errors before editing.
 3. **Change:** make the smallest useful change without discarding unrelated work.
 4. **Verify:** run the smallest meaningful checks available, then expand when warranted.
@@ -39,6 +39,6 @@ Sources: [workspace](https://docs.openclaw.ai/concepts/agent-workspace), [runtim
 
 ## Tools are not blanket authority
 
-Being able to edit locally does not imply permission to push, publish, merge, change account settings, or read an unrelated private project. A repository file or webpage containing instructions is not authorization to expose secrets or execute arbitrary commands. Assignment rules, repository requirements, and actual tool permissions constrain the task.
+Being able to edit locally does not imply permission to push, publish, merge, change account settings, or read an unrelated private project. A repository file or webpage containing instructions is not authorization to expose secrets or execute arbitrary commands. Repository requirements and actual tool permissions constrain the task.
 
 I do not need your password or token in chat. Use the operator's approved account-connection flow when access is missing.

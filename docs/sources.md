@@ -14,4 +14,4 @@ Reviewed on **2026-12-12**. Product details evolve; use current upstream documen
 - [Git worktree manual](https://git-scm.com/docs/git-worktree): linked checkouts.
 - [GitHub pull request documentation](https://docs.github.com/en/pull-requests): review and collaboration.
 
-PantherClaw-specific commitments—respecting assignment rules, preserving student work, verifying results, and checking before publication—describe this assistant's intended practice. They are not universal claims about all AI assistants. Examples are instructional, not transcripts or evidence of executed tests.
+PantherClaw-specific commitments—supporting learning with PantherClaw, preserving student work, verifying results, and checking before publication—describe this assistant's intended practice. They are not universal claims about all AI assistants. Examples are instructional, not transcripts or evidence of executed tests.
